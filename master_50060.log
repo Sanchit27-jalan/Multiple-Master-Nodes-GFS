@@ -1,0 +1,523 @@
+2025-11-30 18:24:45,388 - __main__ - INFO - Generated server ID: 49d11fdf
+2025-11-30 18:24:45,389 - asyncio - DEBUG - Using selector: KqueueSelector
+2025-11-30 18:24:45,389 - asyncio - DEBUG - Using selector: KqueueSelector
+2025-11-30 18:24:45,395 - __main__ - INFO - Registered GFSService
+2025-11-30 18:24:45,396 - __main__ - INFO - Master server 49d11fdf starting on localhost:50060 (Primary: False)
+2025-11-30 18:25:36,072 - __main__ - INFO - Generated server ID: 5bae00c7
+2025-11-30 18:25:36,072 - asyncio - DEBUG - Using selector: KqueueSelector
+2025-11-30 18:25:36,073 - asyncio - DEBUG - Using selector: KqueueSelector
+2025-11-30 18:25:36,079 - __main__ - INFO - Registered GFSService
+2025-11-30 18:25:36,082 - __main__ - INFO - Master server 5bae00c7 starting on localhost:50060 (Primary: True)
+2025-11-30 18:25:36,294 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:36,295 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:36,349 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:36,350 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:36,405 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:36,406 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:36,504 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:36,506 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:36,563 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:36,564 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:36,621 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:36,622 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:36,679 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:36,680 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:36,735 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:36,736 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:36,794 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:36,795 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:36,850 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:36,851 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:36,906 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:36,907 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:36,960 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:36,962 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,019 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,020 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,075 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,076 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,130 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,131 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,185 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,185 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,241 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,242 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,299 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,300 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,354 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,355 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,412 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,413 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,469 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,470 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,541 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,542 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,594 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,595 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,649 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,650 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,707 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,707 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,763 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,764 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,821 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,822 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,878 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:37,879 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,934 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,935 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+
+
+=== STARTING MASTER 50060 ===
+
+2025-11-30 18:25:37,989 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:37,990 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:38,047 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50061: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50061: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:38,048 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:38,107 - master.internal.raft.raft - WARNING - Failed to request vote from localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:38,158 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:38,216 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:38,273 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:38,331 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:38,388 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:38,446 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:38,504 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:38,587 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:38,641 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:38,698 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:38,755 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:38,811 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:38,864 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:38,921 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:38,974 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:39,027 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:39,084 - master.internal.multi_master - INFO - Node became Raft leader - updating primary_addr to self (localhost:50060)
+2025-11-30 18:25:39,185 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:39,242 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:39,297 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:39,356 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:39,411 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:39,465 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:39,523 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:39,581 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:39,649 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:39,707 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:39,764 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:39,823 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:39,881 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:39,936 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_status:14, grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"}"
+>
+2025-11-30 18:25:39,991 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:40,049 - master.internal.raft.raft - DEBUG - Failed to send heartbeat to localhost:50062: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)"
+	debug_error_string = "UNKNOWN:Error received from peer  {grpc_message:"failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50062: Failed to connect to remote host: connect: Connection refused (61)", grpc_status:14}"
+>
+2025-11-30 18:25:42,088 - master.internal.metadata.metadata - INFO - Registered new chunk server 2401e58a: total_space=994662584320, free_space=994662584320, last_heartbeat=1764507342.088556
+2025-11-30 18:25:42,088 - master.internal.service.gfs_service - INFO - Registered chunk server: 2401e58a at localhost:50051
+2025-11-30 18:25:42,098 - master.internal.multi_master - INFO - Node became Raft leader - updating primary_addr to self (localhost:50060)
+2025-11-30 18:25:44,098 - master.internal.metadata.metadata - INFO - Registered new chunk server dc2fbcfb: total_space=994662584320, free_space=994662584320, last_heartbeat=1764507344.0988128
+2025-11-30 18:25:44,098 - master.internal.service.gfs_service - INFO - Registered chunk server: dc2fbcfb at localhost:50052
+2025-11-30 18:25:46,092 - master.internal.metadata.metadata - INFO - Registered new chunk server 88ff46ea: total_space=994662584320, free_space=994662584320, last_heartbeat=1764507346.092797
+2025-11-30 18:25:46,092 - master.internal.service.gfs_service - INFO - Registered chunk server: 88ff46ea at localhost:50053
+2025-11-30 18:25:58,025 - master.internal.metadata.metadata - INFO - get_available_servers: checking 3 servers, min_space=67108864, timeout=15.0
+2025-11-30 18:25:58,025 - master.internal.metadata.metadata - INFO - Server 2401e58a is available (free_space=552325971968, last_heartbeat=0.9s ago)
+2025-11-30 18:25:58,025 - master.internal.metadata.metadata - INFO - Server dc2fbcfb is available (free_space=552329412608, last_heartbeat=3.9s ago)
+2025-11-30 18:25:58,025 - master.internal.metadata.metadata - INFO - Server 88ff46ea is available (free_space=552329367552, last_heartbeat=1.9s ago)
+2025-11-30 18:25:58,025 - master.internal.metadata.metadata - INFO - get_available_servers: found 3 available servers out of 3 total
+2025-11-30 18:25:58,025 - __main__ - INFO - select_chunk_servers: need 3, found 3 available servers (min_space=67108864)
+2025-11-30 18:25:58,025 - __main__ - INFO -   Available server: 2401e58a (free_space=552325971968, last_heartbeat=0.9s ago)
+2025-11-30 18:25:58,025 - __main__ - INFO -   Available server: dc2fbcfb (free_space=552329412608, last_heartbeat=3.9s ago)
+2025-11-30 18:25:58,025 - __main__ - INFO -   Available server: 88ff46ea (free_space=552329367552, last_heartbeat=1.9s ago)
+2025-11-30 18:25:58,026 - master.internal.grpc_client - DEBUG - Connected to chunk server at localhost:50053
+2025-11-30 18:25:58,131 - master.internal.grpc_client - DEBUG - Connected to chunk server at localhost:50051
+2025-11-30 18:25:58,133 - master.internal.grpc_client - DEBUG - Connected to chunk server at localhost:50052
+2025-11-30 18:25:58,135 - master.internal.service.gfs_service - DEBUG - Synced chunk 1 versions: master now at version 6
+2025-11-30 18:25:58,135 - master.internal.grpc_client - DEBUG - Connected to chunk server at localhost:50053
+2025-11-30 18:25:58,137 - master.internal.grpc_client - DEBUG - Connected to chunk server at localhost:50053
+2025-11-30 18:25:58,241 - master.internal.grpc_client - DEBUG - Connected to chunk server at localhost:50051
+2025-11-30 18:25:58,244 - master.internal.grpc_client - DEBUG - Connected to chunk server at localhost:50052
+2025-11-30 18:26:29,694 - __main__ - INFO - Generated server ID: dd44cc87
+2025-11-30 18:26:29,695 - asyncio - DEBUG - Using selector: KqueueSelector
+2025-11-30 18:26:29,695 - asyncio - DEBUG - Using selector: KqueueSelector
+2025-11-30 18:26:29,700 - __main__ - INFO - Registered GFSService
+2025-11-30 18:26:29,702 - __main__ - INFO - Master server dd44cc87 starting on localhost:50060 (Primary: False)
+
+
+=== STARTING MASTER 50060 ===
+
